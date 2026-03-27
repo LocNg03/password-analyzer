@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+*_assessed.csv
+data.csv
+.DS_Store
